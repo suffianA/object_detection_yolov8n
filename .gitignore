@@ -1,0 +1,17 @@
+# Ignore Virtual Environments
+venv/
+.venv/
+env/
+
+# Ignore Model Weights and Exported Models
+*.pt
+*.onnx
+*.weights
+*.engine
+
+# Ignore IDE specific files
+.vscode/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
